@@ -7,6 +7,7 @@ import jakarta.persistence.Id;
 import jakarta.persistence.Table;
 import java.time.LocalDate;
 
+// Modelo de Evaluación
 @Entity
 @Table(name = "evaluaciones")   
 public class Evaluacion {

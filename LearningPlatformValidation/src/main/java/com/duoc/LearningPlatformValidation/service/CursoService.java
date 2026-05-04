@@ -6,6 +6,7 @@ import java.util.List;
 import com.duoc.LearningPlatformValidation.model.Curso;
 import com.duoc.LearningPlatformValidation.repository.CursoRepository;
 
+// Servicio para manejar la lógica de negocio relacionada con los cursos
 @Service
 public class CursoService {
 

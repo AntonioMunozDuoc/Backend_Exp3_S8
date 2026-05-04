@@ -6,6 +6,7 @@ import java.util.List;
 import com.duoc.LearningPlatformValidation.model.Evaluacion;
 import com.duoc.LearningPlatformValidation.repository.EvaluacionRepository;
 
+// Servicio para manejar la lógica de negocio relacionada con las evaluaciones
 @Service
 public class EvaluacionService {
 

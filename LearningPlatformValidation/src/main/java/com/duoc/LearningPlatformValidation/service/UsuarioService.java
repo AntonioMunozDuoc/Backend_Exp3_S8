@@ -6,6 +6,7 @@ import java.util.List;
 import com.duoc.LearningPlatformValidation.model.Usuario;
 import com.duoc.LearningPlatformValidation.repository.UsuarioRepository;
 
+//  Servicio para manejar la lógica de negocio relacionada con los usuarios
 @Service
 public class UsuarioService {
 

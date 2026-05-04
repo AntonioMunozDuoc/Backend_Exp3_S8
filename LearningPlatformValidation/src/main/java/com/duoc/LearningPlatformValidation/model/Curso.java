@@ -6,6 +6,7 @@ import jakarta.persistence.GenerationType;
 import jakarta.persistence.Id;
 import jakarta.persistence.Table;
 
+// Modelo de Curso
 @Entity
 @Table(name = "cursos") 
 public class Curso {

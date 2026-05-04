@@ -6,6 +6,7 @@ import java.util.List;
 import com.duoc.LearningPlatformValidation.model.Inscripcion;
 import com.duoc.LearningPlatformValidation.repository.InscripcionRepository;
 
+//  Servicio para manejar la lógica de negocio relacionada con las inscripciones
 @Service
 public class InscripcionService {
 
@@ -33,7 +34,6 @@ public class InscripcionService {
         repo.deleteById(id);
     }
 
-    // 🔥 ESTE ES EL QUE TE FALTABA
     public List<Inscripcion> getByCurso(Long cursoId) {
         return repo.findByCursoId(cursoId);
     }

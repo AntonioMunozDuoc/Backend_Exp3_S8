@@ -6,7 +6,7 @@ import jakarta.persistence.GenerationType;
 import jakarta.persistence.Id;
 import jakarta.persistence.Table;
 
-//  Clase de entidad para representar a un usuario en la plataforma de aprendizaje
+// Modelo de Usuario
 @Entity
 @Table(name = "usuarios")
 public class Usuario {

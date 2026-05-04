@@ -9,6 +9,7 @@ import java.util.List;
 import com.duoc.LearningPlatformValidation.model.Usuario;
 import com.duoc.LearningPlatformValidation.service.UsuarioService;
 
+// Controlador para manejar las operaciones relacionadas con los usuarios
 @RestController
 @RequestMapping("/api/usuarios")
 public class UsuarioController {
